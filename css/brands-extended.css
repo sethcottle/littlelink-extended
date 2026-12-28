@@ -279,6 +279,12 @@
   --button-border:1px solid #000000;
 }
 
+/* Nano */
+.button-nano {
+  --button-text:#FFFFFF;
+  --button-background:#209CE9;
+}
+
 /* NGL */
 .button-ngl {
   --button-text:#FFFFFF;
